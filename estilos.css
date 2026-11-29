@@ -1,0 +1,149 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(145deg,#fdf7ff,#ead5f4 48%,#f8e8f2);color:#4b1748;font-family:'Poppins',sans-serif;overflow-x:hidden}.portada{min-height:100vh;display:grid;place-items:center;padding:28px;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 20%,#fff 0 2px,transparent 3px),radial-gradient(circle at 80% 75%,#fff 0 2px,transparent 3px),linear-gradient(135deg,#f8e9ff,#d8b4e8 55%,#f6dce9)}.portada:before,.portada:after{content:"";position:absolute;width:280px;height:280px;border:1px solid #fff9;border-radius:50%;animation:girar 24s linear infinite}.portada:before{top:-120px;left:-100px}.portada:after{bottom:-140px;right:-90px;width:360px;height:360px}.portada-card{width:min(100%,560px);padding:48px 28px;text-align:center;border:1px solid #fff;border-radius:28px;background:#fff9;box-shadow:0 20px 70px #64265a26;backdrop-filter:blur(10px);position:relative;z-index:1}.mini-flor{font-size:35px;color:#9a4c91}.sobrelinea{font-size:11px;letter-spacing:3px;font-weight:600;color:#8a4a82}.birrete{font-size:54px;margin:14px}.portada h1{font:clamp(36px,8vw,54px) 'Great Vibes',cursive;margin:8px 0;color:#6b2864}.portada-texto{color:#76536f}.nombre-portada{font:clamp(29px,7vw,43px) 'Great Vibes',cursive;margin:24px 0;color:#762d70}.boton-principal{border:0;border-radius:40px;padding:15px 30px;background:linear-gradient(100deg,#70245f,#a75b9c);color:white;font:500 15px 'Poppins';cursor:pointer;box-shadow:0 8px 20px #70245f44;transition:.25s}.boton-principal:hover{transform:translateY(-4px) scale(1.03)}.boton-principal span{margin-left:10px}.toca{font-size:11px;color:#906d8b;margin-top:16px}.flor{position:absolute;color:#fff9;font-size:100px;animation:flotar 5s ease-in-out infinite}.flor-a{left:5%;top:15%}.flor-b{right:6%;bottom:12%;animation-delay:1s}.oculto{display:none}.invitacion{max-width:980px;margin:26px auto;padding:0 18px 35px;animation:aparecer 1s ease both}.barra{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;border-radius:18px 18px 0 0;background:#59134e;color:#f9dff4;letter-spacing:2px}.barra-centro{font-size:11px}.seccion{margin:18px 0;padding:clamp(24px,5vw,48px);border:1px solid #fff;border-radius:22px;background:#fff9;box-shadow:0 12px 35px #67275b13;position:relative;overflow:hidden}.hero{display:grid;grid-template-columns:1fr .85fr;align-items:center;gap:28px}.hero h2{font:clamp(42px,8vw,76px) 'Great Vibes',cursive;margin:8px 0;color:#702766}.hero h2 em{display:block;font-style:normal;font-size:1.15em}.mensaje{line-height:1.9;color:#765c74;max-width:440px}.separador{color:#a45a9a;letter-spacing:8px;margin:15px 0}.foto-marco{padding:12px 12px 30px;background:#fff;box-shadow:0 12px 30px #5b245033;transform:rotate(2deg);position:relative}.foto-marco img{width:100%;height:440px;object-fit:cover;object-position:center 25%;display:block}.cinta-foto{position:absolute;z-index:1;top:-12px;left:50%;transform:translateX(-50%) rotate(-3deg);background:#d9a9d9;color:#5b2458;padding:7px 17px;font:18px 'Great Vibes',cursive;white-space:nowrap}.nombre-bloque{text-align:center;background:linear-gradient(120deg,#e9c9ef,#f8e5f1,#d9b1df)}.nombre-bloque p{font-size:10px;letter-spacing:3px}.nombre-bloque h2{font:clamp(34px,7vw,58px) 'Great Vibes',cursive;margin:12px 0;color:#68245e}.nombre-bloque span{font-size:13px;color:#795374}.detalles{text-align:center}.detalles h2,.cuenta h2{font:42px 'Great Vibes',cursive;margin:5px 0 25px}.detalle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.detalle{padding:22px 12px;border-radius:18px;background:linear-gradient(145deg,#f8eafb,#f5e0ed);border:1px solid #fff}.icono{font-size:28px}.detalle h3{font:24px 'Great Vibes',cursive;margin:8px}.detalle p{font-size:13px;line-height:1.7;color:#65445f}.enlace-mapa{display:inline-block;color:#792d70;font-size:12px;font-weight:600;text-decoration:none;border-bottom:1px solid #b87ab1;padding-bottom:3px}.cuenta{text-align:center;background:linear-gradient(120deg,#5b1b55,#7d3475);color:#fff}.cuenta .sobrelinea{color:#f3cbed}.cuenta h2{font-size:44px}.reloj{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.reloj div{min-width:82px;padding:14px 10px;border:1px solid #ffffff55;border-radius:15px;background:#ffffff16}.reloj strong{display:block;font-size:30px}.reloj span{font-size:9px;letter-spacing:2px}.final{text-align:center;background:linear-gradient(145deg,#f9eafa,#e5c8ed)}.ramita{font-size:32px;color:#9b5894}.final h2{font:58px 'Great Vibes',cursive;margin:8px}.final p{color:#76536f;line-height:1.8}.corazon{font-size:42px;color:#8e3c83;animation:latir 1.5s infinite}.final small{letter-spacing:2px;color:#86547e}@keyframes flotar{50%{transform:translateY(-18px) rotate(10deg)}}@keyframes girar{to{transform:rotate(360deg)}}@keyframes aparecer{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}@keyframes latir{50%{transform:scale(1.2)}}@media(max-width:700px){.hero{grid-template-columns:1fr}.hero-texto{text-align:center}.mensaje{margin:0 auto}.foto-marco{max-width:390px;margin:12px auto}.foto-marco img{height:420px}.detalle-grid{grid-template-columns:1fr}.detalle{padding:18px}.invitacion{padding:0 12px 25px}.seccion{padding:26px 20px}.reloj{gap:7px}.reloj div{min-width:68px}.reloj strong{font-size:25px}}
+/* Galería de recuerdos */
+.galeria{text-align:center;background:linear-gradient(145deg,#fffaff,#f4e3f4)}
+.galeria h2{font:clamp(40px,7vw,54px) 'Great Vibes',cursive;color:#702766;margin:5px 0 8px}
+.galeria-intro{max-width:620px;margin:0 auto 25px;color:#765c74;font-size:13px;line-height:1.8}
+.galeria-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.foto-recuerdo{position:relative;padding:7px;border:1px solid #e8cbe8;border-radius:17px;background:#fff;box-shadow:0 8px 22px #67275b18;cursor:zoom-in;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.foto-recuerdo:hover{transform:translateY(-5px) rotate(-1deg);box-shadow:0 13px 27px #67275b2b}
+.foto-recuerdo img{display:block;width:100%;height:190px;object-fit:cover;border-radius:11px}
+.foto-recuerdo span{position:absolute;right:13px;bottom:13px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#fffdf0e8;color:#8b3e81;font-size:17px}
+.visor-foto{display:none;position:fixed;inset:0;z-index:20;background:#210d22ed;align-items:center;justify-content:center;padding:24px}
+.visor-foto.abierto{display:flex}
+.visor-foto img{max-width:min(94vw,900px);max-height:88vh;object-fit:contain;border:7px solid #fff;border-radius:12px;box-shadow:0 15px 50px #0008}
+.cerrar-visor{position:absolute;top:18px;right:22px;border:0;background:#fff;color:#64245e;border-radius:50%;width:42px;height:42px;font-size:30px;line-height:1;cursor:pointer}
+@media(max-width:700px){.galeria-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.foto-recuerdo img{height:145px}}
+@media(max-width:380px){.foto-recuerdo img{height:120px}}
+
+/* Detalles adicionales para la sección Recuerdos */
+.galeria-intro strong{display:block;margin-top:10px;color:#7b3472;font-weight:600}
+.galeria:before{content:"✿  ✧  ❀  ✧  ✿";display:block;color:#b77eb1;letter-spacing:8px;font-size:17px;margin-bottom:10px}
+.foto-recuerdo:focus-visible{outline:3px solid #a75b9c;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+/* Decoración floral lila, morada y rosa */
+body{
+  background:
+    radial-gradient(ellipse at 8% 12%,#f2dff7 0,transparent 28%),
+    radial-gradient(ellipse at 92% 38%,#f8dce9 0,transparent 25%),
+    radial-gradient(ellipse at 12% 88%,#e5d1f4 0,transparent 30%),
+    linear-gradient(145deg,#fffaff,#ead5f4 48%,#f9e7f0);
+}
+.portada{
+  background:
+    radial-gradient(circle at 12% 18%,#fff 0 2px,transparent 3px),
+    radial-gradient(circle at 82% 78%,#fff 0 2px,transparent 3px),
+    radial-gradient(ellipse at 10% 90%,#d7b5ec 0,transparent 34%),
+    radial-gradient(ellipse at 90% 10%,#f2c8dc 0,transparent 32%),
+    linear-gradient(135deg,#fbf0ff,#d6b3e8 48%,#f5d7e6);
+}
+.portada-card{
+  border:2px solid #fff;
+  outline:1px solid #c99bcf;
+  outline-offset:7px;
+  box-shadow:0 22px 75px #64265a30, inset 0 0 35px #f5e4f8;
+}
+.portada-card:before,.portada-card:after{
+  content:"❀";
+  position:absolute;
+  color:#9b62b0;
+  font-size:42px;
+  text-shadow:0 3px 8px #7b397333;
+}
+.portada-card:before{top:12px;left:17px}
+.portada-card:after{bottom:10px;right:18px;color:#c46c9d}
+.flor{z-index:0;text-shadow:0 8px 20px #8d559933}
+.flor-a{color:#9d6ab6}
+.flor-b{color:#d28caf}
+.seccion{
+  border:1px solid #fff;
+  outline:1px solid #d8b4df;
+  outline-offset:-7px;
+  box-shadow:0 14px 38px #67275b18, inset 0 0 28px #f8eafa66;
+}
+.seccion:before,.seccion:after{
+  position:absolute;
+  pointer-events:none;
+  z-index:0;
+  font-size:clamp(25px,4vw,38px);
+  opacity:.72;
+}
+.seccion:before{
+  content:"❀";
+  top:12px;
+  left:16px;
+  color:#9b65b4;
+}
+.seccion:after{
+  content:"✿";
+  right:16px;
+  bottom:10px;
+  color:#c77da7;
+}
+.seccion>*{position:relative;z-index:1}
+.hero{
+  background:
+    radial-gradient(circle at 4% 8%,#f0d9f4 0 3%,transparent 3.5%),
+    radial-gradient(circle at 96% 92%,#f7dce9 0 4%,transparent 4.5%),
+    #fffaff;
+}
+.nombre-bloque{
+  background:
+    radial-gradient(circle at 10% 20%,#fff9 0 2px,transparent 3px),
+    linear-gradient(120deg,#e7c8f1,#f8e5f1 52%,#d8b4e8);
+}
+.detalle{
+  box-shadow:inset 0 0 18px #fff9,0 5px 15px #8b4c8420;
+  border:1px solid #e5c8e8;
+}
+.detalle:nth-child(1){background:linear-gradient(145deg,#f5e8fb,#fff7fc)}
+.detalle:nth-child(2){background:linear-gradient(145deg,#f8e1ee,#fff7fc)}
+.detalle:nth-child(3){background:linear-gradient(145deg,#e9def8,#fff7fc)}
+.cuenta{
+  background:
+    radial-gradient(circle at 10% 15%,#c58bc455 0 2px,transparent 3px),
+    radial-gradient(circle at 90% 82%,#e8a9cc55 0 3px,transparent 4px),
+    linear-gradient(125deg,#4e174f,#702b78 55%,#8c4b91);
+  border-color:#e8c8ef;
+}
+.galeria{
+  background:
+    radial-gradient(ellipse at 0% 0%,#f0ddf7 0,transparent 32%),
+    radial-gradient(ellipse at 100% 100%,#f8dce9 0,transparent 34%),
+    #fffaff;
+}
+.foto-recuerdo{
+  border:2px solid #fff;
+  outline:1px solid #d9b5df;
+  box-shadow:0 8px 22px #67275b20;
+}
+.foto-recuerdo:nth-child(3n+1){transform:rotate(-1deg)}
+.foto-recuerdo:nth-child(3n){transform:rotate(1deg)}
+.foto-recuerdo:hover{transform:translateY(-6px) rotate(0)}
+.final{
+  background:
+    radial-gradient(ellipse at 8% 15%,#fff 0,transparent 24%),
+    linear-gradient(145deg,#f8eafa,#e2c8f0 55%,#f7dce9);
+}
+.ramita{letter-spacing:8px;color:#9855aa;text-shadow:0 3px 10px #bd82bd66}
+.separador{font-size:19px;color:#a35a9f}
+.enlace-mapa{
+  padding:9px 17px;
+  border:1px solid #c99acb;
+  border-radius:30px;
+  background:linear-gradient(100deg,#f7e7fa,#fbe8f0);
+  transition:.25s;
+}
+.enlace-mapa:hover{background:#ead0f1;transform:translateY(-2px)}
+@keyframes petalos{
+  0%{transform:translateY(-12px) rotate(0deg);opacity:.55}
+  50%{transform:translateY(8px) rotate(12deg);opacity:.9}
+  100%{transform:translateY(-12px) rotate(0deg);opacity:.55}
+}
+.mini-flor{display:inline-block;animation:petalos 4s ease-in-out infinite;color:#8e54a6;text-shadow:0 4px 12px #b77ac255}
+@media(max-width:700px){
+  .seccion:before{top:8px;left:10px;font-size:25px}
+  .seccion:after{right:10px;bottom:7px;font-size:25px}
+  .portada-card{outline-offset:5px}
+}
